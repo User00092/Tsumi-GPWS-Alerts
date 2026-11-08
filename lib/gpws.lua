@@ -228,12 +228,11 @@ end
 local function draw_alert_labels(now)
     if not STATE.enable_ui then return end
     if (now % 1000) >= 500 or G.suppressed then return end
-    local n = 0
+    -- Each alert has a fixed slot (by index), so a label never shifts when others come and go.
     for i = 0, ALERT_COUNT - 1 do
         local a = ALERTS[i]
         if a.state == 1 and a.label ~= "" then
-            hud.label(n * 0.075 + 0.2, 0.05, a.label)
-            n = n + 1
+            hud.label(i * 0.075 + 0.2, 0.05, a.label)
         end
     end
 end
