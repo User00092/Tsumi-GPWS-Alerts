@@ -1,0 +1,23 @@
+{
+    "_notes": "Aircraft lists for GPWS. Entries are model names (\"lazer\") or model hashes as numbers. fighterJets use the jet thresholds; otherIncludedJets only pass the 'Fighter Jets Only' filter. heightAlterations adds metres to the computed altitude (+ reads higher), for planes whose model origin sits well above or below the wheels. Use 'Reload Jets' in the menu after editing.",
+    "fighterJets": [
+        "lazer",
+        "hydra",
+        "starling",
+        "pyro",
+        "molotok",
+        "strikeforce",
+        "raiju"
+    ],
+    "otherIncludedJets": [
+        "besra",
+        "alkonost",
+        "mogul",
+        "rogue",
+        "seabreeze",
+        "volatol"
+    ],
+    "heightAlterations": {
+        "jet": -8
+    }
+}

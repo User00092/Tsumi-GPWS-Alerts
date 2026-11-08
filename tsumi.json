@@ -1,0 +1,10 @@
+{
+    "name": "GPWS-Alerts",
+    "version": "1.0.0",
+    "description": "This mod simulates Ground proximity warning system (GPWS). Lua port of https://www.gta5-mods.com/scripts/gpws-alerts",
+    "apiVersion": 2,
+    "permissions": [
+      "natives"
+    ],
+    "replaces": []
+}
